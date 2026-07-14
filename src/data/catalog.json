@@ -1,0 +1,1709 @@
+{
+  "app": {
+    "name": "Badminton Progress Tracker",
+    "version": "4.1.0"
+  },
+  "skills": [
+    {
+      "id": "ready_stance",
+      "category": "foundations",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Athletic ready stance",
+        "yue": "基本準備姿勢",
+        "zh": "基本准备姿势"
+      },
+      "description": {
+        "en": "Balanced posture with weight forward, racket up and able to move in any direction.",
+        "yue": "重心向前、球拍舉起，保持平衡並可即時向任何方向起動。",
+        "zh": "重心向前、球拍举起，保持平衡并可立即向任何方向启动。"
+      }
+    },
+    {
+      "id": "forehand_grip",
+      "category": "foundations",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=toQ7tOx7Tvs",
+      "name": {
+        "en": "Forehand/basic grip",
+        "yue": "正手基本握拍",
+        "zh": "正手基本握拍"
+      },
+      "description": {
+        "en": "Relaxed handshake grip with correct bevel placement and finger power.",
+        "yue": "以放鬆握手方式握拍，虎口位置正確，能運用手指發力。",
+        "zh": "以放松握手方式握拍，虎口位置正确，能运用手指发力。"
+      }
+    },
+    {
+      "id": "thumb_grip",
+      "category": "foundations",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=toQ7tOx7Tvs",
+      "name": {
+        "en": "Thumb/backhand grip",
+        "yue": "拇指／反手握拍",
+        "zh": "拇指／反手握拍"
+      },
+      "description": {
+        "en": "Thumb supports the wider bevel without squeezing, for backhand actions.",
+        "yue": "拇指輕托闊斜面而不握死，適用於反手擊球。",
+        "zh": "拇指轻托宽斜面而不握死，适用于反手击球。"
+      }
+    },
+    {
+      "id": "bevel_grip",
+      "category": "foundations",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=toQ7tOx7Tvs",
+      "name": {
+        "en": "Bevel grip",
+        "yue": "斜面握拍",
+        "zh": "斜面握拍"
+      },
+      "description": {
+        "en": "Uses the bevel for around-the-head, late forehand and selected backhand shots.",
+        "yue": "懂得以斜面握拍處理頭頂區、較遲正手及部分反手球。",
+        "zh": "懂得以斜面握拍处理头顶区、较迟正手及部分反手球。"
+      }
+    },
+    {
+      "id": "panhandle_control",
+      "category": "foundations",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=toQ7tOx7Tvs",
+      "name": {
+        "en": "Panhandle grip used only when appropriate",
+        "yue": "平底鍋握拍運用時機",
+        "zh": "平底锅握拍运用时机"
+      },
+      "description": {
+        "en": "Avoids panhandle for overhead strokes but uses it appropriately at the net or body.",
+        "yue": "高遠球不誤用平底鍋握法，只在網前或身體附近適當使用。",
+        "zh": "高远球不误用平底锅握法，只在网前或身体附近适当使用。"
+      }
+    },
+    {
+      "id": "grip_change",
+      "category": "foundations",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=toQ7tOx7Tvs",
+      "name": {
+        "en": "Fast relaxed grip changes",
+        "yue": "快速放鬆轉換握拍",
+        "zh": "快速放松转换握拍"
+      },
+      "description": {
+        "en": "Changes grip through the fingers before contact without excessive tension.",
+        "yue": "擊球前以手指快速轉換握拍，過程保持放鬆。",
+        "zh": "击球前以手指快速转换握拍，过程保持放松。"
+      }
+    },
+    {
+      "id": "split_step",
+      "category": "foundations",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=fBa08o5GEqw",
+      "name": {
+        "en": "Split-step timing",
+        "yue": "分腿墊步時機",
+        "zh": "分腿垫步时机"
+      },
+      "description": {
+        "en": "Lands the split step as the opponent contacts the shuttle and pushes immediately.",
+        "yue": "在對手擊球一刻落地分腿墊步，並立即蹬地起動。",
+        "zh": "在对手击球一刻落地分腿垫步，并立即蹬地启动。"
+      }
+    },
+    {
+      "id": "racket_preparation",
+      "category": "foundations",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Early racket preparation",
+        "yue": "提早準備球拍",
+        "zh": "提前准备球拍"
+      },
+      "description": {
+        "en": "Racket is prepared early with compact backswing appropriate to the situation.",
+        "yue": "能提早舉拍，並按情況採用合適而精簡的引拍。",
+        "zh": "能提前举拍，并按情况采用合适而精简的引拍。"
+      }
+    },
+    {
+      "id": "chasse_step",
+      "category": "footwork",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=fBa08o5GEqw",
+      "name": {
+        "en": "Chassé movement",
+        "yue": "併步移動",
+        "zh": "并步移动"
+      },
+      "description": {
+        "en": "Moves efficiently without crossing feet when distance and time suit a chassé.",
+        "yue": "在合適距離及時間下以併步有效移動，不會雙腳互相交叉。",
+        "zh": "在合适距离及时间下以并步有效移动，不会双脚互相交叉。"
+      }
+    },
+    {
+      "id": "crossover_step",
+      "category": "footwork",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=fBa08o5GEqw",
+      "name": {
+        "en": "Crossover movement",
+        "yue": "交叉步移動",
+        "zh": "交叉步移动"
+      },
+      "description": {
+        "en": "Uses crossover steps for longer distances while maintaining balance and orientation.",
+        "yue": "長距離移動時懂得使用交叉步，同時保持平衡及面向球場。",
+        "zh": "长距离移动时懂得使用交叉步，同时保持平衡及面向球场。"
+      }
+    },
+    {
+      "id": "forecourt_lunge",
+      "category": "footwork",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=fBa08o5GEqw",
+      "name": {
+        "en": "Forecourt lunge technique",
+        "yue": "前場跨步技術",
+        "zh": "前场跨步技术"
+      },
+      "description": {
+        "en": "Heel-to-toe landing, knee aligned, torso controlled and racket leg leading.",
+        "yue": "腳跟至腳掌著地、膝蓋對齊、上身穩定，持拍腳在前。",
+        "zh": "脚跟至脚掌着地、膝盖对齐、上身稳定，持拍脚在前。"
+      }
+    },
+    {
+      "id": "lunge_recovery",
+      "category": "footwork",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=fBa08o5GEqw",
+      "name": {
+        "en": "Recovery from lunge",
+        "yue": "跨步後回位",
+        "zh": "跨步后回位"
+      },
+      "description": {
+        "en": "Uses the front leg and free arm to recover quickly without collapsing forward.",
+        "yue": "利用前腳及非持拍手快速回位，不會向前塌下。",
+        "zh": "利用前脚及非持拍手快速回位，不会向前塌下。"
+      }
+    },
+    {
+      "id": "rear_forehand_scissor",
+      "category": "footwork",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=fBa08o5GEqw",
+      "name": {
+        "en": "Rear forehand scissor kick",
+        "yue": "後場正手剪刀跳",
+        "zh": "后场正手剪刀跳"
+      },
+      "description": {
+        "en": "Rotates hips and changes legs through the stroke to recover forward.",
+        "yue": "擊球時轉髖及交換雙腳，落地後可順勢向前回位。",
+        "zh": "击球时转髋及交换双脚，落地后可顺势向前回位。"
+      }
+    },
+    {
+      "id": "rear_forehand_jumpout",
+      "category": "footwork",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=fBa08o5GEqw",
+      "name": {
+        "en": "Rear forehand jump-out",
+        "yue": "後場正手單腳起跳",
+        "zh": "后场正手单脚起跳"
+      },
+      "description": {
+        "en": "Jumps from and lands primarily on the racket leg with controlled sideways recovery.",
+        "yue": "主要以持拍腳起跳及落地，並可控制側向回位。",
+        "zh": "主要以持拍脚起跳及落地，并可控制侧向回位。"
+      }
+    },
+    {
+      "id": "round_head_footwork",
+      "category": "footwork",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=fBa08o5GEqw",
+      "name": {
+        "en": "Around-the-head footwork",
+        "yue": "頭頂區步法",
+        "zh": "头顶区步法"
+      },
+      "description": {
+        "en": "Gets behind the shuttle in the rear backhand corner to use an overhead forehand.",
+        "yue": "能移到球後，在反手後場以頭頂正手擊球。",
+        "zh": "能移到球后，在反手后场以头顶正手击球。"
+      }
+    },
+    {
+      "id": "backhand_rear_footwork",
+      "category": "footwork",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=fBa08o5GEqw",
+      "name": {
+        "en": "Rear-court backhand footwork",
+        "yue": "後場反手步法",
+        "zh": "后场反手步法"
+      },
+      "description": {
+        "en": "Turns and moves efficiently to play a late rear-court backhand with balance.",
+        "yue": "能有效轉身及移動，在平衡下處理較遲的後場反手球。",
+        "zh": "能有效转身及移动，在平衡下处理较迟的后场反手球。"
+      }
+    },
+    {
+      "id": "side_defence_footwork",
+      "category": "footwork",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=BQfXztjZcIA",
+      "name": {
+        "en": "Side defensive movement",
+        "yue": "兩側防守步法",
+        "zh": "两侧防守步法"
+      },
+      "description": {
+        "en": "Uses a compact step or lunge to defend wide smashes and recovers promptly.",
+        "yue": "以小步或跨步防守兩側殺球，並能迅速回位。",
+        "zh": "以小步或跨步防守两侧杀球，并能迅速回位。"
+      }
+    },
+    {
+      "id": "six_corner_linking",
+      "category": "footwork",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=fBa08o5GEqw",
+      "name": {
+        "en": "Six-corner movement linking",
+        "yue": "六點步法連貫",
+        "zh": "六点步法连贯"
+      },
+      "description": {
+        "en": "Links split step, travel, hitting step and recovery smoothly across all corners.",
+        "yue": "能在六個角落流暢連接分腿墊步、移動、擊球步及回位。",
+        "zh": "能在六个角落流畅连接分腿垫步、移动、击球步及回位。"
+      }
+    },
+    {
+      "id": "base_recovery",
+      "category": "footwork",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=fBa08o5GEqw",
+      "name": {
+        "en": "Recovery to an appropriate base",
+        "yue": "回到合適中心位置",
+        "zh": "回到合适中心位置"
+      },
+      "description": {
+        "en": "Recovers to a base determined by shot quality, opponent position and discipline.",
+        "yue": "按己方球質、對手位置及項目回到合適中心，而非固定一點。",
+        "zh": "按己方球质、对手位置及项目回到合适中心，而非固定一点。"
+      }
+    },
+    {
+      "id": "backhand_low_serve",
+      "category": "serveReturn",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=ZlPxYx7VRGA",
+      "name": {
+        "en": "Backhand low serve",
+        "yue": "反手短發球",
+        "zh": "反手短发球"
+      },
+      "description": {
+        "en": "Consistently passes close to the tape and lands near the front service line.",
+        "yue": "穩定貼網而過，落點接近前發球線。",
+        "zh": "稳定贴网而过，落点接近前发球线。"
+      }
+    },
+    {
+      "id": "backhand_flick_serve",
+      "category": "serveReturn",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=wad0j6i-j6w",
+      "name": {
+        "en": "Backhand flick serve",
+        "yue": "反手偷後場發球",
+        "zh": "反手偷后场发球"
+      },
+      "description": {
+        "en": "Uses the same preparation as the low serve and reaches the rear service area.",
+        "yue": "準備動作與短發球一致，能突然發至後場發球區。",
+        "zh": "准备动作与短发球一致，能突然发至后场发球区。"
+      }
+    },
+    {
+      "id": "drive_serve",
+      "category": "serveReturn",
+      "disciplines": [
+        "MD",
+        "WD",
+        "XD_M",
+        "XD_W"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=wad0j6i-j6w",
+      "name": {
+        "en": "Drive serve",
+        "yue": "平快發球",
+        "zh": "平快发球"
+      },
+      "description": {
+        "en": "A legal, controlled surprise serve directed into a receiver weakness.",
+        "yue": "合法而受控地以平快球突襲接發者弱點。",
+        "zh": "合法而受控地以平快球突袭接发者弱点。"
+      }
+    },
+    {
+      "id": "forehand_high_serve",
+      "category": "serveReturn",
+      "disciplines": [
+        "MS",
+        "WS"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=Q5AY-sNovX4",
+      "name": {
+        "en": "Forehand high serve",
+        "yue": "正手高遠發球",
+        "zh": "正手高远发球"
+      },
+      "description": {
+        "en": "Reaches high and deep near the rear boundary with consistent direction.",
+        "yue": "穩定發出高而深、接近後界線的發球。",
+        "zh": "稳定发出高而深、接近后界线的发球。"
+      }
+    },
+    {
+      "id": "forehand_low_serve",
+      "category": "serveReturn",
+      "disciplines": [
+        "MS",
+        "WS"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=Q5AY-sNovX4",
+      "name": {
+        "en": "Forehand low serve",
+        "yue": "正手短發球",
+        "zh": "正手短发球"
+      },
+      "description": {
+        "en": "Uses a controlled underarm action to produce a tight low serve.",
+        "yue": "以受控下手動作發出貼網短球。",
+        "zh": "以受控下手动作发出贴网短球。"
+      }
+    },
+    {
+      "id": "return_low_net",
+      "category": "serveReturn",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Low-serve return: net",
+        "yue": "接短發球：放網",
+        "zh": "接短发球：放网"
+      },
+      "description": {
+        "en": "Takes the shuttle early and plays a tight straight or cross net return.",
+        "yue": "提早接球，回出貼網直線或斜線小球。",
+        "zh": "提前接球，回出贴网直线或斜线小球。"
+      }
+    },
+    {
+      "id": "return_low_push",
+      "category": "serveReturn",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Low-serve return: push",
+        "yue": "接短發球：推球",
+        "zh": "接短发球：推球"
+      },
+      "description": {
+        "en": "Pushes flat into space with compact finger action and controlled height.",
+        "yue": "以精簡手指發力把球平推至空位，控制過網高度。",
+        "zh": "以精简手指发力把球平推至空位，控制过网高度。"
+      }
+    },
+    {
+      "id": "return_low_lift",
+      "category": "serveReturn",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Low-serve return: attacking lift",
+        "yue": "接短發球：進攻挑球",
+        "zh": "接短发球：进攻挑球"
+      },
+      "description": {
+        "en": "Lifts with sufficient height and depth, preferably away from the strongest attacker.",
+        "yue": "挑球有足夠高度及深度，並盡量避開最強進攻者。",
+        "zh": "挑球有足够高度及深度，并尽量避开最强进攻者。"
+      }
+    },
+    {
+      "id": "return_flick",
+      "category": "serveReturn",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Flick-serve return",
+        "yue": "接偷後場發球",
+        "zh": "接偷后场发球"
+      },
+      "description": {
+        "en": "Moves back quickly and selects a controlled attacking or neutralising reply.",
+        "yue": "快速後退，選擇受控進攻或化解對方優勢的回球。",
+        "zh": "快速后退，选择受控进攻或化解对方优势的回球。"
+      }
+    },
+    {
+      "id": "serve_disguise",
+      "category": "serveReturn",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=ZlPxYx7VRGA",
+      "name": {
+        "en": "Serve preparation consistency and disguise",
+        "yue": "發球動作一致與隱蔽",
+        "zh": "发球动作一致与隐蔽"
+      },
+      "description": {
+        "en": "Low, flick and drive variations share a stable starting routine and preparation.",
+        "yue": "短、偷後場及平快發球使用穩定而相似的起始及準備動作。",
+        "zh": "短、偷后场及平快发球使用稳定而相似的起始及准备动作。"
+      }
+    },
+    {
+      "id": "forehand_clear",
+      "category": "overhead",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=xRv1JLg4NMM",
+      "name": {
+        "en": "Forehand high clear",
+        "yue": "正手高遠球",
+        "zh": "正手高远球"
+      },
+      "description": {
+        "en": "Uses rotation, relaxed acceleration and a high contact to reach the rear court.",
+        "yue": "利用轉體、放鬆加速及高擊球點把球打到後場。",
+        "zh": "利用转体、放松加速及高击球点把球打到后场。"
+      }
+    },
+    {
+      "id": "attacking_clear",
+      "category": "overhead",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=xRv1JLg4NMM",
+      "name": {
+        "en": "Attacking clear",
+        "yue": "進攻平高球",
+        "zh": "进攻平高球"
+      },
+      "description": {
+        "en": "Travels flatter and faster while still clearing the opponent to the rear court.",
+        "yue": "球路較平較快，同時越過對手到達後場。",
+        "zh": "球路较平较快，同时越过对手到达后场。"
+      }
+    },
+    {
+      "id": "straight_drop",
+      "category": "overhead",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=u--taRfMoTs",
+      "name": {
+        "en": "Straight overhead drop",
+        "yue": "直線吊球",
+        "zh": "直线吊球"
+      },
+      "description": {
+        "en": "Same preparation as clear or smash with controlled pace and tight landing.",
+        "yue": "準備動作與高遠或殺球相似，速度受控而落點貼網。",
+        "zh": "准备动作与高远或杀球相似，速度受控而落点贴网。"
+      }
+    },
+    {
+      "id": "cross_drop",
+      "category": "overhead",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=u--taRfMoTs",
+      "name": {
+        "en": "Cross-court overhead drop",
+        "yue": "斜線吊球",
+        "zh": "斜线吊球"
+      },
+      "description": {
+        "en": "Produces angle without excessive wrist turn or loss of balance.",
+        "yue": "在不過度扭腕或失去平衡下打出斜線角度。",
+        "zh": "在不过度扭腕或失去平衡下打出斜线角度。"
+      }
+    },
+    {
+      "id": "slice_drop",
+      "category": "overhead",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=u--taRfMoTs",
+      "name": {
+        "en": "Forehand slice drop",
+        "yue": "正手切球",
+        "zh": "正手切球"
+      },
+      "description": {
+        "en": "Brushes across the shuttle to change pace and direction while preserving disguise.",
+        "yue": "以切擦方式改變速度及方向，同時保持動作隱蔽。",
+        "zh": "以切擦方式改变速度及方向，同时保持动作隐蔽。"
+      }
+    },
+    {
+      "id": "reverse_slice_drop",
+      "category": "overhead",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=u--taRfMoTs",
+      "name": {
+        "en": "Reverse-slice drop",
+        "yue": "反手面切球",
+        "zh": "反手面切球"
+      },
+      "description": {
+        "en": "Uses reverse slice safely and accurately without forcing the forearm or wrist.",
+        "yue": "安全準確地使用反切，避免勉強扭動前臂或手腕。",
+        "zh": "安全准确地使用反切，避免勉强扭动前臂或手腕。"
+      }
+    },
+    {
+      "id": "full_smash",
+      "category": "overhead",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=H7kpZ9inc10",
+      "name": {
+        "en": "Full smash",
+        "yue": "全力殺球",
+        "zh": "全力杀球"
+      },
+      "description": {
+        "en": "Combines kinetic-chain rotation, high contact, pronation and balanced recovery.",
+        "yue": "結合動力鏈轉體、高擊球點、前臂內旋及平衡回位。",
+        "zh": "结合动力链转体、高击球点、前臂内旋及平衡回位。"
+      }
+    },
+    {
+      "id": "stick_smash",
+      "category": "overhead",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=atct-8dSwcU",
+      "name": {
+        "en": "Stick smash",
+        "yue": "點殺／手腕突擊",
+        "zh": "点杀／手腕突击"
+      },
+      "description": {
+        "en": "Short, explosive action that creates steep pace with limited body rotation.",
+        "yue": "以短促爆發動作，在較少身體轉動下打出快速下壓球。",
+        "zh": "以短促爆发动作，在较少身体转动下打出快速下压球。"
+      }
+    },
+    {
+      "id": "half_smash",
+      "category": "overhead",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=H7kpZ9inc10",
+      "name": {
+        "en": "Half smash / controlled smash",
+        "yue": "半殺／控制殺球",
+        "zh": "半杀／控制杀球"
+      },
+      "description": {
+        "en": "Trades some speed for placement, steepness, recovery and follow-up quality.",
+        "yue": "犧牲部分速度以換取落點、角度、回位及下一拍質素。",
+        "zh": "牺牲部分速度以换取落点、角度、回位及下一拍质量。"
+      }
+    },
+    {
+      "id": "jump_smash",
+      "category": "overhead",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=Seony5Owsb8",
+      "name": {
+        "en": "Jump smash",
+        "yue": "跳殺",
+        "zh": "跳杀"
+      },
+      "description": {
+        "en": "Times take-off and contact, controls body in the air and lands safely to recover.",
+        "yue": "掌握起跳及擊球時機，空中控制身體並安全落地回位。",
+        "zh": "掌握起跳及击球时机，空中控制身体并安全落地回位。"
+      }
+    },
+    {
+      "id": "around_head_overhead",
+      "category": "overhead",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=xRv1JLg4NMM",
+      "name": {
+        "en": "Around-the-head overhead stroke",
+        "yue": "頭頂區正手擊球",
+        "zh": "头顶区正手击球"
+      },
+      "description": {
+        "en": "Maintains side-on rotation and contact in front when striking from the backhand rear corner.",
+        "yue": "在反手後場仍保持側身轉體，於身體前方擊球。",
+        "zh": "在反手后场仍保持侧身转体，于身体前方击球。"
+      }
+    },
+    {
+      "id": "overhead_disguise",
+      "category": "overhead",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Overhead preparation and disguise",
+        "yue": "上手球動作一致與隱蔽",
+        "zh": "上手球动作一致与隐蔽"
+      },
+      "description": {
+        "en": "Clear, drop and smash begin from a similar preparation and contact approach.",
+        "yue": "高遠、吊球及殺球使用相似準備及接觸球方式。",
+        "zh": "高远、吊球及杀球使用相似准备及接触球方式。"
+      }
+    },
+    {
+      "id": "backhand_clear",
+      "category": "backhandRear",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=F7Clf4SnTlI",
+      "name": {
+        "en": "Rear-court backhand clear",
+        "yue": "後場反手高遠球",
+        "zh": "后场反手高远球"
+      },
+      "description": {
+        "en": "Uses thumb/finger power, forearm rotation and timing to reach the rear court.",
+        "yue": "以拇指／手指發力、前臂旋轉及準確時機把球打到後場。",
+        "zh": "以拇指／手指发力、前臂旋转及准确时机把球打到后场。"
+      }
+    },
+    {
+      "id": "backhand_drop",
+      "category": "backhandRear",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=F7Clf4SnTlI",
+      "name": {
+        "en": "Rear-court backhand drop",
+        "yue": "後場反手吊球",
+        "zh": "后场反手吊球"
+      },
+      "description": {
+        "en": "Controls a late backhand softly to the forecourt with stable preparation.",
+        "yue": "以穩定準備把較遲反手球柔和控制到前場。",
+        "zh": "以稳定准备把较迟反手球柔和控制到前场。"
+      }
+    },
+    {
+      "id": "backhand_drive_rear",
+      "category": "backhandRear",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=F7Clf4SnTlI",
+      "name": {
+        "en": "Rear-court backhand drive",
+        "yue": "後場反手平抽",
+        "zh": "后场反手平抽"
+      },
+      "description": {
+        "en": "Produces a flatter neutralising or attacking backhand from shoulder height.",
+        "yue": "在肩高位置打出較平的反手球，用作化解或反攻。",
+        "zh": "在肩高位置打出较平的反手球，用作化解或反攻。"
+      }
+    },
+    {
+      "id": "backhand_cross_drop",
+      "category": "backhandRear",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=F7Clf4SnTlI",
+      "name": {
+        "en": "Cross-court backhand drop",
+        "yue": "反手斜線吊球",
+        "zh": "反手斜线吊球"
+      },
+      "description": {
+        "en": "Creates cross-court angle from the rear backhand corner with control and disguise.",
+        "yue": "從反手後場受控而隱蔽地打出斜線吊球。",
+        "zh": "从反手后场受控而隐蔽地打出斜线吊球。"
+      }
+    },
+    {
+      "id": "forehand_drive",
+      "category": "midcourt",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Forehand drive",
+        "yue": "正手平抽",
+        "zh": "正手平抽"
+      },
+      "description": {
+        "en": "Compact preparation, contact in front and finger acceleration for a flat trajectory.",
+        "yue": "精簡準備、身前擊球及手指加速，打出平直球路。",
+        "zh": "精简准备、身前击球及手指加速，打出平直球路。"
+      }
+    },
+    {
+      "id": "backhand_drive",
+      "category": "midcourt",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Backhand drive",
+        "yue": "反手平抽",
+        "zh": "反手平抽"
+      },
+      "description": {
+        "en": "Uses thumb and finger action with a compact swing and quick recovery.",
+        "yue": "以拇指及手指發力，揮拍精簡並迅速回復準備。",
+        "zh": "以拇指及手指发力，挥拍精简并迅速恢复准备。"
+      }
+    },
+    {
+      "id": "flat_exchange",
+      "category": "midcourt",
+      "disciplines": [
+        "MD",
+        "WD",
+        "XD_M",
+        "XD_W"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Flat-drive exchange control",
+        "yue": "平抽擋連續控制",
+        "zh": "平抽挡连续控制"
+      },
+      "description": {
+        "en": "Maintains racket readiness, pace and placement through repeated fast exchanges.",
+        "yue": "在連續快速平抽擋中保持舉拍、速度及落點控制。",
+        "zh": "在连续快速平抽挡中保持举拍、速度及落点控制。"
+      }
+    },
+    {
+      "id": "forehand_push",
+      "category": "midcourt",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Forehand push",
+        "yue": "正手推球",
+        "zh": "正手推球"
+      },
+      "description": {
+        "en": "Guides the shuttle into gaps with compact finger action and controlled pace.",
+        "yue": "以精簡手指動作及受控速度把球推到空位。",
+        "zh": "以精简手指动作及受控速度把球推到空位。"
+      }
+    },
+    {
+      "id": "backhand_push",
+      "category": "midcourt",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Backhand push",
+        "yue": "反手推球",
+        "zh": "反手推球"
+      },
+      "description": {
+        "en": "Uses thumb/finger pressure to direct the shuttle accurately from the backhand side.",
+        "yue": "以拇指／手指壓力從反手方向準確推球。",
+        "zh": "以拇指／手指压力从反手方向准确推球。"
+      }
+    },
+    {
+      "id": "midcourt_interception",
+      "category": "midcourt",
+      "disciplines": [
+        "MD",
+        "WD",
+        "XD_M",
+        "XD_W"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=QLYJJ3Jpzsc",
+      "name": {
+        "en": "Midcourt interception",
+        "yue": "中場封截",
+        "zh": "中场封截"
+      },
+      "description": {
+        "en": "Reads the reply early, moves forward and contacts above net height when possible.",
+        "yue": "提早預判回球並向前封截，盡量在網高以上擊球。",
+        "zh": "提前预判回球并向前封截，尽量在网高以上击球。"
+      }
+    },
+    {
+      "id": "body_drive_defence",
+      "category": "midcourt",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=BQfXztjZcIA",
+      "name": {
+        "en": "Body drive and jammed-shuttle handling",
+        "yue": "身體附近平抽及解困",
+        "zh": "身体附近平抽及解困"
+      },
+      "description": {
+        "en": "Changes grip quickly to handle fast shuttles directed at the body and racket hip.",
+        "yue": "快速轉換握拍，處理射向身體及持拍側髖部的快球。",
+        "zh": "快速转换握拍，处理射向身体及持拍侧髋部的快球。"
+      }
+    },
+    {
+      "id": "forehand_net",
+      "category": "net",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=U_vsaTLT2lk",
+      "name": {
+        "en": "Forehand net shot",
+        "yue": "正手放網",
+        "zh": "正手放网"
+      },
+      "description": {
+        "en": "Takes the shuttle early with a soft grip and controlled follow-through.",
+        "yue": "以放鬆握拍提早接球，收拍幅度受控。",
+        "zh": "以放松握拍提前接球，收拍幅度受控。"
+      }
+    },
+    {
+      "id": "backhand_net",
+      "category": "net",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=U_vsaTLT2lk",
+      "name": {
+        "en": "Backhand net shot",
+        "yue": "反手放網",
+        "zh": "反手放网"
+      },
+      "description": {
+        "en": "Uses a stable racket face and soft finger control for a tight return.",
+        "yue": "以穩定拍面及柔和手指控制回出貼網球。",
+        "zh": "以稳定拍面及柔和手指控制回出贴网球。"
+      }
+    },
+    {
+      "id": "spinning_net",
+      "category": "net",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=U_vsaTLT2lk",
+      "name": {
+        "en": "Spinning/tumbling net shot",
+        "yue": "搓球／滾網球",
+        "zh": "搓球／滚网球"
+      },
+      "description": {
+        "en": "Brushes the cork to create spin while keeping the shuttle tight to the net.",
+        "yue": "切擦球頭製造旋轉，同時令球貼網而過。",
+        "zh": "切擦球头制造旋转，同时令球贴网而过。"
+      }
+    },
+    {
+      "id": "cross_net",
+      "category": "net",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=osFWRFKk88E",
+      "name": {
+        "en": "Cross-court net shot",
+        "yue": "斜線放網",
+        "zh": "斜线放网"
+      },
+      "description": {
+        "en": "Controls angle and height without telegraphing the direction too early.",
+        "yue": "控制斜線角度及高度，不會過早暴露方向。",
+        "zh": "控制斜线角度及高度，不会过早暴露方向。"
+      }
+    },
+    {
+      "id": "forehand_lift",
+      "category": "net",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Forehand lift",
+        "yue": "正手挑球",
+        "zh": "正手挑球"
+      },
+      "description": {
+        "en": "Uses legs and fingers to lift high and deep from below net height.",
+        "yue": "利用腿部及手指由網下把球挑得高而深。",
+        "zh": "利用腿部及手指由网下把球挑得高而深。"
+      }
+    },
+    {
+      "id": "backhand_lift",
+      "category": "net",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Backhand lift",
+        "yue": "反手挑球",
+        "zh": "反手挑球"
+      },
+      "description": {
+        "en": "Uses thumb and finger power to achieve height, depth and directional control.",
+        "yue": "以拇指及手指發力，控制挑球高度、深度及方向。",
+        "zh": "以拇指及手指发力，控制挑球高度、深度及方向。"
+      }
+    },
+    {
+      "id": "net_kill",
+      "category": "net",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=U_vsaTLT2lk",
+      "name": {
+        "en": "Net kill",
+        "yue": "撲球",
+        "zh": "扑球"
+      },
+      "description": {
+        "en": "Contacts above net height with a short downward action and avoids touching the net.",
+        "yue": "在網高以上以短促下壓動作擊球，並避免觸網。",
+        "zh": "在网高以上以短促下压动作击球，并避免触网。"
+      }
+    },
+    {
+      "id": "brush_kill",
+      "category": "net",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=U_vsaTLT2lk",
+      "name": {
+        "en": "Brush net kill",
+        "yue": "掃球／刷球",
+        "zh": "扫球／刷球"
+      },
+      "description": {
+        "en": "Brushes across a very tight shuttle to produce downward flight without hitting the net.",
+        "yue": "橫向刷過非常貼網的球，使球向下並避免碰網。",
+        "zh": "横向刷过非常贴网的球，使球向下并避免碰网。"
+      }
+    },
+    {
+      "id": "net_hold_flick",
+      "category": "net",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=osFWRFKk88E",
+      "name": {
+        "en": "Hold-and-flick deception at the net",
+        "yue": "網前停頓假動作",
+        "zh": "网前停顿假动作"
+      },
+      "description": {
+        "en": "Holds a common preparation then changes direction or lifts late with finger action.",
+        "yue": "保持相同準備，最後以手指改變方向或突然挑球。",
+        "zh": "保持相同准备，最后以手指改变方向或突然挑球。"
+      }
+    },
+    {
+      "id": "defensive_stance",
+      "category": "defence",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=BQfXztjZcIA",
+      "name": {
+        "en": "Defensive stance and racket position",
+        "yue": "防守準備姿勢與舉拍",
+        "zh": "防守准备姿势与举拍"
+      },
+      "description": {
+        "en": "Low balanced stance, racket in front and grip ready to change quickly.",
+        "yue": "重心稍低而平衡，球拍置於身前並可快速轉換握拍。",
+        "zh": "重心稍低而平衡，球拍置于身前并可快速转换握拍。"
+      }
+    },
+    {
+      "id": "straight_block",
+      "category": "defence",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=BQfXztjZcIA",
+      "name": {
+        "en": "Straight smash block",
+        "yue": "直線擋殺",
+        "zh": "直线挡杀"
+      },
+      "description": {
+        "en": "Absorbs pace with a relaxed grip and returns tightly to the straight forecourt.",
+        "yue": "以放鬆握拍卸力，把殺球貼網擋到直線前場。",
+        "zh": "以放松握拍卸力，把杀球贴网挡到直线前场。"
+      }
+    },
+    {
+      "id": "cross_block",
+      "category": "defence",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=BQfXztjZcIA",
+      "name": {
+        "en": "Cross-court smash block",
+        "yue": "斜線擋殺",
+        "zh": "斜线挡杀"
+      },
+      "description": {
+        "en": "Redirects a smash cross-court with compact control and acceptable risk.",
+        "yue": "以精簡控制把殺球改向斜線，同時管理失誤風險。",
+        "zh": "以精简控制把杀球改向斜线，同时管理失误风险。"
+      }
+    },
+    {
+      "id": "defensive_lift",
+      "category": "defence",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=BQfXztjZcIA",
+      "name": {
+        "en": "Defensive lift",
+        "yue": "防守挑高球",
+        "zh": "防守挑高球"
+      },
+      "description": {
+        "en": "Converts smash pace into sufficient height and depth to reset the rally.",
+        "yue": "借用殺球速度挑出足夠高度及深度，重整回合。",
+        "zh": "借用杀球速度挑出足够高度及深度，重整回合。"
+      }
+    },
+    {
+      "id": "counter_drive",
+      "category": "defence",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=BQfXztjZcIA",
+      "name": {
+        "en": "Counter-drive defence",
+        "yue": "防守反抽",
+        "zh": "防守反抽"
+      },
+      "description": {
+        "en": "Meets the shuttle early and drives flat into space to turn defence into attack.",
+        "yue": "提早迎球並平抽到空位，把防守轉為進攻。",
+        "zh": "提前迎球并平抽到空位，把防守转为进攻。"
+      }
+    },
+    {
+      "id": "body_smash_defence",
+      "category": "defence",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=BQfXztjZcIA",
+      "name": {
+        "en": "Body-smash defence",
+        "yue": "追身殺球防守",
+        "zh": "追身杀球防守"
+      },
+      "description": {
+        "en": "Uses compact grip changes and creates space to handle smashes at the torso or hip.",
+        "yue": "以精簡轉握及讓出空間，處理射向軀幹或髖部的殺球。",
+        "zh": "以精简转握及让出空间，处理射向躯干或髋部的杀球。"
+      }
+    },
+    {
+      "id": "doubles_defence_rotation",
+      "category": "defence",
+      "disciplines": [
+        "MD",
+        "WD",
+        "XD_M",
+        "XD_W"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XcM2SsgXNg8",
+      "name": {
+        "en": "Doubles defensive rotation",
+        "yue": "雙打防守輪轉",
+        "zh": "双打防守轮转"
+      },
+      "description": {
+        "en": "Maintains side-by-side coverage, communicates and rotates after blocks or lifts.",
+        "yue": "保持左右防守覆蓋，溝通並在擋球或挑球後輪轉。",
+        "zh": "保持左右防守覆盖，沟通并在挡球或挑球后轮转。"
+      }
+    },
+    {
+      "id": "defence_to_attack",
+      "category": "defence",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=BQfXztjZcIA",
+      "name": {
+        "en": "Defence-to-attack transition",
+        "yue": "守轉攻",
+        "zh": "守转攻"
+      },
+      "description": {
+        "en": "Recognises a weak attack and moves forward immediately after a quality block or drive.",
+        "yue": "辨認較弱進攻，在高質素擋球或反抽後立即向前轉攻。",
+        "zh": "辨认较弱进攻，在高质量挡球或反抽后立即向前转攻。"
+      }
+    },
+    {
+      "id": "contact_consistency",
+      "category": "tactical",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Contact-point consistency",
+        "yue": "擊球點穩定性",
+        "zh": "击球点稳定性"
+      },
+      "description": {
+        "en": "Contacts the shuttle at a repeatable height and position under movement pressure.",
+        "yue": "在移動壓力下仍能於可重複的高度及位置擊球。",
+        "zh": "在移动压力下仍能于可重复的高度及位置击球。"
+      }
+    },
+    {
+      "id": "shot_quality_pressure",
+      "category": "tactical",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Shot quality under pressure",
+        "yue": "受壓下球質",
+        "zh": "受压下球质"
+      },
+      "description": {
+        "en": "Maintains usable height, depth, pace and placement when late or under attack.",
+        "yue": "在被動或受攻時仍保持可用的高度、深度、速度及落點。",
+        "zh": "在被动或受攻时仍保持可用的高度、深度、速度及落点。"
+      }
+    },
+    {
+      "id": "rally_consistency",
+      "category": "tactical",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Rally consistency and error control",
+        "yue": "多拍穩定與失誤控制",
+        "zh": "多拍稳定与失误控制"
+      },
+      "description": {
+        "en": "Sustains neutral rallies and chooses lower-risk options when the shuttle is difficult.",
+        "yue": "能維持中性多拍，遇上困難球時選擇較低風險方案。",
+        "zh": "能维持中性多拍，遇上困难球时选择较低风险方案。"
+      }
+    },
+    {
+      "id": "anticipation",
+      "category": "tactical",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Anticipation from cues",
+        "yue": "根據線索預判",
+        "zh": "根据线索预判"
+      },
+      "description": {
+        "en": "Reads opponent preparation, contact point, balance and court gaps without guessing blindly.",
+        "yue": "根據對手準備、擊球點、平衡及空位預判，而非盲目估計。",
+        "zh": "根据对手准备、击球点、平衡及空位预判，而非盲目估计。"
+      }
+    },
+    {
+      "id": "pace_variation",
+      "category": "tactical",
+      "disciplines": [
+        "ALL"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XlODCgDRqK0",
+      "name": {
+        "en": "Variation of pace and trajectory",
+        "yue": "速度與球路變化",
+        "zh": "速度与球路变化"
+      },
+      "description": {
+        "en": "Changes pace, height and direction deliberately rather than playing one rhythm.",
+        "yue": "有目的地改變速度、高度及方向，而非只用單一節奏。",
+        "zh": "有目的地改变速度、高度及方向，而非只用单一节奏。"
+      }
+    },
+    {
+      "id": "singles_base",
+      "category": "tactical",
+      "disciplines": [
+        "MS",
+        "WS"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=LewjrBRG7Ws",
+      "name": {
+        "en": "Singles base positioning",
+        "yue": "單打中心位置",
+        "zh": "单打中心位置"
+      },
+      "description": {
+        "en": "Adjusts base according to own shot, opponent options and recovery time.",
+        "yue": "按己方回球、對手選擇及回位時間調整中心位置。",
+        "zh": "按己方回球、对手选择及回位时间调整中心位置。"
+      }
+    },
+    {
+      "id": "singles_four_corner",
+      "category": "tactical",
+      "disciplines": [
+        "MS",
+        "WS"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=LewjrBRG7Ws",
+      "name": {
+        "en": "Four-corner pressure",
+        "yue": "單打四角調動",
+        "zh": "单打四角调动"
+      },
+      "description": {
+        "en": "Moves the opponent between front/rear and side-to-side while protecting own balance.",
+        "yue": "在保持自身平衡下，前後左右調動對手。",
+        "zh": "在保持自身平衡下，前后左右调动对手。"
+      }
+    },
+    {
+      "id": "singles_rally_building",
+      "category": "tactical",
+      "disciplines": [
+        "MS",
+        "WS"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=LewjrBRG7Ws",
+      "name": {
+        "en": "Singles rally construction",
+        "yue": "單打組織多拍",
+        "zh": "单打组织多拍"
+      },
+      "description": {
+        "en": "Builds openings through depth, space, pace changes and repeated pressure.",
+        "yue": "利用深度、空位、節奏轉換及連續施壓製造機會。",
+        "zh": "利用深度、空位、节奏转换及连续施压制造机会。"
+      }
+    },
+    {
+      "id": "singles_attack_transition",
+      "category": "tactical",
+      "disciplines": [
+        "MS",
+        "WS"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=R0Jdda4fVz0",
+      "name": {
+        "en": "Singles attack/neutral/defence transition",
+        "yue": "單打攻守轉換",
+        "zh": "单打攻守转换"
+      },
+      "description": {
+        "en": "Recognises rally state and changes base, shot risk and recovery accordingly.",
+        "yue": "辨認回合屬進攻、中性或防守，並相應調整中心、風險及回位。",
+        "zh": "辨认回合属进攻、中性或防守，并相应调整中心、风险及回位。"
+      }
+    },
+    {
+      "id": "singles_finish",
+      "category": "tactical",
+      "disciplines": [
+        "MS",
+        "WS"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=R0Jdda4fVz0",
+      "name": {
+        "en": "Creating and finishing an opening in singles",
+        "yue": "單打製造及把握得分機會",
+        "zh": "单打制造及把握得分机会"
+      },
+      "description": {
+        "en": "Recognises a short reply, attacks the space and prepares for the likely next shot.",
+        "yue": "辨認短回球，攻擊空位並預備對方最可能的下一拍。",
+        "zh": "辨认短回球，攻击空位并预备对方最可能的下一拍。"
+      }
+    },
+    {
+      "id": "doubles_front_back",
+      "category": "tactical",
+      "disciplines": [
+        "MD",
+        "WD"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XcM2SsgXNg8",
+      "name": {
+        "en": "Doubles front-back attacking formation",
+        "yue": "雙打前後進攻站位",
+        "zh": "双打前后进攻站位"
+      },
+      "description": {
+        "en": "Rear player attacks while front player pressures net and midcourt replies.",
+        "yue": "後場球員進攻，前場球員壓迫網前及中場回球。",
+        "zh": "后场球员进攻，前场球员压迫网前及中场回球。"
+      }
+    },
+    {
+      "id": "doubles_attack_rotation",
+      "category": "tactical",
+      "disciplines": [
+        "MD",
+        "WD"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=QLYJJ3Jpzsc",
+      "name": {
+        "en": "Doubles attacking rotation",
+        "yue": "雙打進攻輪轉",
+        "zh": "双打进攻轮转"
+      },
+      "description": {
+        "en": "Rotates based on shuttle direction, rear-player movement and quality of attack.",
+        "yue": "按球路、後場球員移動及進攻質素作出輪轉。",
+        "zh": "按球路、后场球员移动及进攻质量作出轮转。"
+      }
+    },
+    {
+      "id": "doubles_side_defence",
+      "category": "tactical",
+      "disciplines": [
+        "MD",
+        "WD"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XcM2SsgXNg8",
+      "name": {
+        "en": "Doubles side-by-side defence",
+        "yue": "雙打左右防守站位",
+        "zh": "双打左右防守站位"
+      },
+      "description": {
+        "en": "Shares width, protects the middle and adjusts depth against attack angle.",
+        "yue": "共同覆蓋闊度、保護中路，並按進攻角度調整前後深度。",
+        "zh": "共同覆盖宽度、保护中路，并按进攻角度调整前后深度。"
+      }
+    },
+    {
+      "id": "doubles_first_three",
+      "category": "tactical",
+      "disciplines": [
+        "MD",
+        "WD"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=QLYJJ3Jpzsc",
+      "name": {
+        "en": "Doubles first three shots",
+        "yue": "雙打前三拍",
+        "zh": "双打前三拍"
+      },
+      "description": {
+        "en": "Serve, return and third shot are planned to gain attack or deny the opponent attack.",
+        "yue": "有計劃地處理發球、接發及第三拍，以取得或阻止進攻。",
+        "zh": "有计划地处理发球、接发及第三拍，以取得或阻止进攻。"
+      }
+    },
+    {
+      "id": "doubles_channel_attack",
+      "category": "tactical",
+      "disciplines": [
+        "MD",
+        "WD"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=QLYJJ3Jpzsc",
+      "name": {
+        "en": "Channel and body attack",
+        "yue": "雙打通道及追身進攻",
+        "zh": "双打通道及追身进攻"
+      },
+      "description": {
+        "en": "Targets between defenders, racket hip and movement seams to create weak replies.",
+        "yue": "攻擊兩名守方之間、持拍側髖部及移動交界，製造弱回球。",
+        "zh": "攻击两名守方之间、持拍侧髋部及移动交界，制造弱回球。"
+      }
+    },
+    {
+      "id": "doubles_transition",
+      "category": "tactical",
+      "disciplines": [
+        "MD",
+        "WD"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=XcM2SsgXNg8",
+      "name": {
+        "en": "Doubles formation transition",
+        "yue": "雙打站位轉換",
+        "zh": "双打站位转换"
+      },
+      "description": {
+        "en": "Changes smoothly between attack, defence and flat formation without leaving gaps.",
+        "yue": "在進攻、防守及平抽站位之間流暢轉換，不留下空位。",
+        "zh": "在进攻、防守及平抽站位之间流畅转换，不留下空位。"
+      }
+    },
+    {
+      "id": "mixed_attack_rotation",
+      "category": "tactical",
+      "disciplines": [
+        "XD_M",
+        "XD_W"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=J_oi4_g9XjI",
+      "name": {
+        "en": "Mixed-doubles attacking rotation",
+        "yue": "混雙進攻輪轉",
+        "zh": "混双进攻轮转"
+      },
+      "description": {
+        "en": "Maintains pressure while rotating according to ability, position and shuttle direction.",
+        "yue": "按能力、位置及球路輪轉，同時維持進攻壓力。",
+        "zh": "按能力、位置及球路轮转，同时维持进攻压力。"
+      }
+    },
+    {
+      "id": "mixed_formation_recovery",
+      "category": "tactical",
+      "disciplines": [
+        "XD_M",
+        "XD_W"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=J_oi4_g9XjI",
+      "name": {
+        "en": "Mixed formation recovery after disruption",
+        "yue": "混雙失位後重組",
+        "zh": "混双失位后重组"
+      },
+      "description": {
+        "en": "Recovers an effective formation after lifts, scrambling defence or role reversals.",
+        "yue": "在挑球、被動救球或角色倒轉後重組有效站位。",
+        "zh": "在挑球、被动救球或角色倒转后重组有效站位。"
+      }
+    },
+    {
+      "id": "mixed_male_rear_attack",
+      "category": "tactical",
+      "disciplines": [
+        "XD_M"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=J_oi4_g9XjI",
+      "name": {
+        "en": "Mixed male-role rear-court attack",
+        "yue": "混雙男方後場進攻",
+        "zh": "混双男方后场进攻"
+      },
+      "description": {
+        "en": "Uses variation and placement to create interceptions for the front partner.",
+        "yue": "以速度及落點變化製造前場拍檔封截機會。",
+        "zh": "以速度及落点变化制造前场搭档封截机会。"
+      }
+    },
+    {
+      "id": "mixed_male_cover",
+      "category": "tactical",
+      "disciplines": [
+        "XD_M"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=J_oi4_g9XjI",
+      "name": {
+        "en": "Mixed male-role mid/rear court coverage",
+        "yue": "混雙男方中後場覆蓋",
+        "zh": "混双男方中后场覆盖"
+      },
+      "description": {
+        "en": "Covers lifts and pushes behind the front partner without overcommitting.",
+        "yue": "在不過度搶位下，覆蓋前場拍檔身後的挑球及推球。",
+        "zh": "在不过度抢位下，覆盖前场搭档身后的挑球及推球。"
+      }
+    },
+    {
+      "id": "mixed_male_defence",
+      "category": "tactical",
+      "disciplines": [
+        "XD_M"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=J_oi4_g9XjI",
+      "name": {
+        "en": "Mixed male-role defensive transition",
+        "yue": "混雙男方防守轉換",
+        "zh": "混双男方防守转换"
+      },
+      "description": {
+        "en": "Defends width, helps cover partner pressure and leads the transition back to attack.",
+        "yue": "覆蓋防守闊度、支援受壓拍檔，並帶動重新轉攻。",
+        "zh": "覆盖防守宽度、支援受压搭档，并带动重新转攻。"
+      }
+    },
+    {
+      "id": "mixed_female_front",
+      "category": "tactical",
+      "disciplines": [
+        "XD_W"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=J_oi4_g9XjI",
+      "name": {
+        "en": "Mixed female-role front-court interception",
+        "yue": "混雙女方前場封截",
+        "zh": "混双女方前场封截"
+      },
+      "description": {
+        "en": "Holds an active front position and intercepts blocks, drives and loose net replies.",
+        "yue": "保持主動前場位置，封截擋球、平抽及較鬆網前回球。",
+        "zh": "保持主动前场位置，封截挡球、平抽及较松网前回球。"
+      }
+    },
+    {
+      "id": "mixed_female_serve_return",
+      "category": "tactical",
+      "disciplines": [
+        "XD_W"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=J_oi4_g9XjI",
+      "name": {
+        "en": "Mixed female-role serve and return pressure",
+        "yue": "混雙女方發接發壓迫",
+        "zh": "混双女方发接发压迫"
+      },
+      "description": {
+        "en": "Uses accurate serve/return choices to establish front-court pressure early.",
+        "yue": "以準確發接發選擇，及早建立前場壓力。",
+        "zh": "以准确发接发选择，及早建立前场压力。"
+      }
+    },
+    {
+      "id": "mixed_female_defence",
+      "category": "tactical",
+      "disciplines": [
+        "XD_W"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=J_oi4_g9XjI",
+      "name": {
+        "en": "Mixed female-role defensive transition",
+        "yue": "混雙女方防守轉換",
+        "zh": "混双女方防守转换"
+      },
+      "description": {
+        "en": "Defends assigned space, blocks purposefully and moves forward when attack is regained.",
+        "yue": "守好負責區域，有目的地擋球，重奪進攻後向前移動。",
+        "zh": "守好负责区域，有目的地挡球，重夺进攻后向前移动。"
+      }
+    }
+  ]
+}

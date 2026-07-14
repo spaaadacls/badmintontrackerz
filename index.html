@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b6b46">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="description" content="Cloud-synced badminton skill progression tracker, scorekeeper and tactics board.">
+  <title>Badminton Progress Tracker</title>
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+  <noscript><div class="noscript">JavaScript is required to run the Badminton Progress Tracker.</div></noscript>
+  <section id="authGate" class="auth-gate" hidden aria-labelledby="authTitle">
+    <div class="auth-card">
+      <div class="auth-logo" aria-hidden="true">🏸</div>
+      <h1 id="authTitle">Sign in to your tracker</h1>
+      <p id="authText">Use Google Sign-In to securely retrieve your data from Firebase.</p>
+      <button id="googleSignInBtn" class="google-sign-in" type="button">
+        <span class="google-mark" aria-hidden="true">G</span>
+        <span>Continue with Google</span>
+      </button>
+      <p class="small muted">Only your Firebase user ID can access your records. The app does not request Google Drive or Google Sheets access.</p>
+    </div>
+  </section>
+  <div id="loading" class="loading" role="status" aria-live="polite">
+    <div class="loader-card">
+      <div class="spinner"></div>
+      <h2 id="loadingTitle">Loading your tracker…</h2>
+      <p class="muted" id="loadingText">Signing in and retrieving your Firebase data…</p>
+    </div>
+  </div>
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <div class="app-shell" hidden>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand-row">
+          <div class="brand-mark" aria-hidden="true">🏸</div>
+          <div style="min-width:0">
+            <div class="brand-title" data-i18n="appTitle">Badminton Progress Tracker</div>
+            <div class="brand-sub" id="userLine">Google account</div>
+          </div>
+        </div>
+        <div class="top-actions">
+          <span id="syncBadge" class="pill" hidden></span>
+          <label class="sr-only" for="profileSelect">Profile</label>
+          <select id="profileSelect" class="compact-select" aria-label="Profile"></select>
+          <label class="sr-only" for="languageSelect">Language</label>
+          <select id="languageSelect" class="compact-select" aria-label="Language">
+            <option value="en">English</option>
+            <option value="yue">廣東話</option>
+            <option value="zh">简体中文</option>
+          </select>
+          <button id="signOutBtn" class="btn ghost" type="button" hidden>Sign out</button>
+        </div>
+      </div>
+    </header>
+    <div id="statusBanner" class="status-banner" role="status" aria-live="polite"></div>
+
+    <main class="content">
+      <section id="view-dashboard" class="view active"></section>
+      <section id="view-skills" class="view"></section>
+      <section id="view-score" class="view"></section>
+      <section id="view-tactics" class="view"></section>
+      <section id="view-profiles" class="view"></section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <div class="nav-inner">
+        <button class="nav-btn active" data-view="dashboard"><span>⌂</span><span data-i18n="navDashboard">Overview</span></button>
+        <button class="nav-btn" data-view="skills"><span>◎</span><span data-i18n="navSkills">Skills</span></button>
+        <button class="nav-btn" data-view="score"><span>21</span><span data-i18n="navScore">Score</span></button>
+        <button class="nav-btn" data-view="tactics"><span>↗</span><span data-i18n="navTactics">Tactics</span></button>
+        <button class="nav-btn" data-view="profiles"><span>♟</span><span data-i18n="navProfiles">Profiles</span></button>
+      </div>
+    </nav>
+  </div>
+
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>

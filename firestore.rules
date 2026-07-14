@@ -1,0 +1,131 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function owns(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    function validString(value, maxLength) {
+      return value is string && value.size() <= maxLength;
+    }
+
+    function optionalString(data, field, maxLength) {
+      return !(field in data) || validString(data[field], maxLength);
+    }
+
+    function validDiscipline(value) {
+      return value in ['MS', 'WS', 'MD', 'WD', 'XD_M', 'XD_W'];
+    }
+
+    function validLanguage(value) {
+      return value in ['en', 'yue', 'zh'];
+    }
+
+    function validRating(value) {
+      return value is number && value >= 0 && value <= 10;
+    }
+
+    match /users/{uid} {
+      allow read: if owns(uid);
+      allow create: if owns(uid)
+        && request.resource.data.uid == uid
+        && request.resource.data.keys().hasOnly([
+          'uid', 'email', 'displayName', 'photoURL', 'schemaVersion',
+          'createdAt', 'updatedAt', 'lastLoginAt'
+        ]);
+      allow update: if owns(uid)
+        && request.resource.data.uid == uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+          'email', 'displayName', 'photoURL', 'schemaVersion',
+          'updatedAt', 'lastLoginAt'
+        ]);
+      allow delete: if false;
+
+      match /profiles/{profileId} {
+        allow read: if owns(uid);
+        allow create, update: if owns(uid)
+          && request.resource.data.profileId == profileId
+          && request.resource.data.profileType in ['self', 'student']
+          && validString(request.resource.data.name, 100)
+          && optionalString(request.resource.data, 'email', 150)
+          && validDiscipline(request.resource.data.discipline)
+          && validLanguage(request.resource.data.preferredLanguage)
+          && optionalString(request.resource.data, 'notes', 2000)
+          && request.resource.data.keys().hasOnly([
+            'profileId', 'profileType', 'name', 'email', 'discipline',
+            'preferredLanguage', 'notes', 'createdAt', 'updatedAt', 'createdBy'
+          ]);
+        allow delete: if owns(uid);
+      }
+
+      match /ratings/{ratingId} {
+        allow read: if owns(uid);
+        allow create, update: if owns(uid)
+          && validString(request.resource.data.profileId, 120)
+          && validString(request.resource.data.skillId, 120)
+          && validRating(request.resource.data.playerRating)
+          && validRating(request.resource.data.coachRating)
+          && validRating(request.resource.data.targetRating)
+          && optionalString(request.resource.data, 'notes', 2000)
+          && request.resource.data.keys().hasOnly([
+            'profileId', 'skillId', 'playerRating', 'coachRating',
+            'targetRating', 'notes', 'updatedAt', 'updatedBy'
+          ]);
+        allow delete: if owns(uid);
+      }
+
+      match /matches/{matchId} {
+        allow read: if owns(uid);
+        allow create, update: if owns(uid)
+          && request.resource.data.matchId == matchId
+          && validString(request.resource.data.profileId, 120)
+          && validString(request.resource.data.sideA, 120)
+          && validString(request.resource.data.sideB, 120)
+          && validDiscipline(request.resource.data.discipline)
+          && request.resource.data.bestOf in [1, 3, 5]
+          && request.resource.data.targetPoints is int
+          && request.resource.data.targetPoints >= 1
+          && request.resource.data.targetPoints <= 99
+          && request.resource.data.games is list
+          && request.resource.data.rallyLog is list
+          && request.resource.data.games.size() <= 5
+          && request.resource.data.rallyLog.size() <= 1000
+          && request.resource.data.keys().hasOnly([
+            'matchId', 'profileId', 'sideA', 'sideB', 'discipline',
+            'matchType', 'bestOf', 'targetPoints', 'winByTwo', 'pointCap',
+            'players', 'games', 'rallyLog', 'winner', 'startedAt', 'completedAt',
+            'notes', 'savedAt', 'savedBy'
+          ]);
+        allow delete: if owns(uid);
+      }
+
+      match /tactics/{tacticId} {
+        allow read: if owns(uid);
+        allow create, update: if owns(uid)
+          && request.resource.data.tacticId == tacticId
+          && validString(request.resource.data.profileId, 120)
+          && validString(request.resource.data.title, 150)
+          && validDiscipline(request.resource.data.discipline)
+          && request.resource.data.diagram is map
+          && request.resource.data.keys().hasOnly([
+            'tacticId', 'profileId', 'title', 'discipline', 'diagram',
+            'createdAt', 'updatedAt', 'savedBy'
+          ]);
+        allow delete: if owns(uid);
+      }
+
+      match /private/{documentId} {
+        allow read, create, update, delete: if owns(uid)
+          && documentId in ['session', 'preferences', 'migration'];
+      }
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
